@@ -1,5 +1,3 @@
-![Ocean Tides Logo](https://oceantides.ai/logo.svg)
-
 # BFF Trading System - Wiki
 
 Sistema automatizado de screening y generacion de senales para acciones estadounidenses usando la API de Alpaca Markets.
