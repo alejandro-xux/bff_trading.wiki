@@ -87,12 +87,12 @@ Sistema automatizado de screening y generacion de senales para acciones estadoun
 | [SSL/TLS](07-Deployment-SSL-TLS) | Let's Encrypt (pendiente) |
 | [Backup y Recovery](07-Deployment-Backup-y-Recovery) | SQLite backup, DR plan |
 
-### [08 - Configuracion](08-Config-Variables-de-Entorno)
+### [08 - Configuracion](08-Configuracion-Variables-de-Entorno)
 | Pagina | Descripcion |
 |--------|-------------|
-| [Variables de Entorno](08-Config-Variables-de-Entorno) | Todas las env vars |
-| [Settings](08-Config-Settings) | config/settings.py completo |
-| [Seguridad](08-Config-Seguridad) | Secrets, hardening checklist |
+| [Variables de Entorno](08-Configuracion-Variables-de-Entorno) | Todas las env vars y .env.example |
+| [Settings](08-Configuracion-Settings) | BFF_CONFIG, SCREENER_CONFIG, schedules |
+| [Seguridad](08-Configuracion-Seguridad) | OAuth, JWT, CORS, headers, secretos |
 
 ### [09 - Desarrollo](09-Dev-Setup-Local)
 | Pagina | Descripcion |
