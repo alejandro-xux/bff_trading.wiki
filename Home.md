@@ -94,13 +94,13 @@ Sistema automatizado de screening y generacion de senales para acciones estadoun
 | [Settings](08-Configuracion-Settings) | BFF_CONFIG, SCREENER_CONFIG, schedules |
 | [Seguridad](08-Configuracion-Seguridad) | OAuth, JWT, CORS, headers, secretos |
 
-### [09 - Desarrollo](09-Dev-Setup-Local)
+### [09 - Desarrollo](09-Desarrollo-Setup-Local)
 | Pagina | Descripcion |
 |--------|-------------|
-| [Setup Local](09-Dev-Setup-Local) | Python venv + npm dev |
-| [Testing](09-Dev-Testing) | pytest, markers, coverage |
-| [Scripts Utilidad](09-Dev-Scripts-Utilidad) | backtest, symbol_analysis, verify |
-| [Troubleshooting](09-Dev-Troubleshooting) | Errores comunes + soluciones |
+| [Setup Local](09-Desarrollo-Setup-Local) | Python venv + npm dev, estructura del proyecto |
+| [Testing](09-Desarrollo-Testing) | pytest, markers, datos sinteticos |
+| [Scripts Utilidad](09-Desarrollo-Scripts-Utilidad) | backtest, symbol_analysis, verify_connection |
+| [Troubleshooting](09-Desarrollo-Troubleshooting) | Errores comunes + soluciones |
 
 ### [10 - Changelog](10-Changelog)
 | Pagina | Descripcion |
